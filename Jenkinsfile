@@ -22,14 +22,12 @@ pipeline {
         }
 
         stage('Test') {
-            agent { docker { image 'node:20-alpine'; reuseNode true } }
             steps {
                 sh 'npm test'
             }
         }
 
         stage('Build') {
-            agent { docker { image 'node:20-alpine'; reuseNode true } }
             steps {
                 sh 'npm run build'
                 archiveArtifacts artifacts: 'dist/**', fingerprint: true
