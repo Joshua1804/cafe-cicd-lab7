@@ -1,0 +1,8 @@
+[
+  { "name": "Espresso", "desc": "Rich double shot.", "price": 2.5 },
+  { "name": "Cappuccino", "desc": "Espresso, steamed milk, foam.", "price": 3.8 },
+  { "name": "Cold Brew", "desc": "Steeped for 18 hours.", "price": 4.2 },
+  { "name": "Butter Croissant", "desc": "Baked fresh every morning.", "price": 3.0 },
+  { "name": "Blueberry Muffin", "desc": "Soft, sweet, studded with berries.", "price": 3.2 },
+  { "name": "Avocado Toast", "desc": "Sourdough, lime, chilli flakes.", "price": 6.5 }
+]

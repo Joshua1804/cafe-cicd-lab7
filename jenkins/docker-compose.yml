@@ -1,0 +1,18 @@
+# Local Jenkins with Docker access so the pipeline can build/run containers.
+# Start:  docker compose -f jenkins/docker-compose.yml up -d --build
+# UI:     http://localhost:8080   (initial password: docker logs jenkins-lab7)
+services:
+  jenkins:
+    build: .
+    container_name: jenkins-lab7
+    user: root
+    ports:
+      - "8080:8080"
+      - "50000:50000"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+volumes:
+  jenkins_home:

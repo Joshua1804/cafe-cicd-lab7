@@ -1,0 +1,12 @@
+{
+  "name": "cafe-website",
+  "version": "1.0.0",
+  "description": "Bean & Pipeline Café - Lab 7 CI/CD demo",
+  "private": true,
+  "scripts": {
+    "test": "node --test scripts/",
+    "build": "node scripts/build.js",
+    "start": "npx --yes http-server dist -p 8080"
+  },
+  "engines": { "node": ">=18" }
+}
